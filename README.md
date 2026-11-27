@@ -1,3 +1,5 @@
+https://steamcommunity.com/sharedfiles/filedetails/?id=3844930813
+
 This is a custom modification for the game Space Engineers.
 English localization has been added. *Updated*;
 The main part of the mod works, but not all checks have been completed yet. Please note that errors, freezes, and lags may occur.
