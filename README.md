@@ -7,7 +7,7 @@ The minimum area that can be scanned is 1 by 1 km, and the maximum is 10 by 10 k
 
 The choice between modes is made in the display settings panel (or any other block that has a display); there, scanning and other mode‑related manipulations are also performed. There are 8 operating modes in total:
 1. Video / LIDAR — video with a plugin or LIDAR;
-2. LIDAR;
+2. LIDAR (if the plugin is not installed);
 3. Terrain relief scanner;
 4. Terrain relief scanner with marks of detected grids (ally, enemy, neutral. Base, small or large grid; there is an option to create GPS markers for detected grids). *Updated*;
 5. Geological scanning of ore deposits (does not detect small deposits; there is an option to create GPS markers for detected deposits);
